@@ -161,13 +161,13 @@ Singularity Functions are exposed to addition, substraction, integration and dif
 
 ## The Plan and Prototype  
 
-lorem ipsum dolar ipsta lorem ipsum dolar ipsta lorem ipsum dolar ipsta lorem ipsum dolar ipsta lorem ipsum dolar ipsta lorem ipsum dolar ipsta lorem ipsum dolar ipsta lorem ipsum dolar ipstalorem ipsum dolar ipsta lorem ipsum dolar ipstalorem ipsum dolar ipstalorem ipsum dolar ipsta   
+TODO 
 
 
 
 # Timeline  
 
-lorem ipsum dolar ipsta lorem ipsum dolar ipsta lorem ipsum dolar ipsta lorem ipsum dolar ipstav lorem ipsum dolar ipstalorem ipsum dolar ipsta lorem ipsum dolar ipsta lorem ipsum dolar ipsta lorem ipsum dolar ipsta lorem ipsum dolar ipsta  
+TODO  
 
 # References  
 
